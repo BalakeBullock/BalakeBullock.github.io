@@ -1,0 +1,17 @@
+---
+title: "My website"
+author: "Blake Bullock"
+date: "2026-11-19"
+output: rmdformats::downcute
+---
+
+```{r setup, include=FALSE}
+knitr::opts_chunk$set(echo = TRUE)
+```
+
+# [**CV**](http://example.com) [**Resume**](http://example.com) [**Final Project**](Links\Final-Project.html)
+
+```{r}
+
+```
+
